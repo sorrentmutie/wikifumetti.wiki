@@ -1,1 +1,1 @@
-# 🕷️ Ghost Rider
+# 🔥 Ghost Rider
