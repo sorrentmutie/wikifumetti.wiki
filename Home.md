@@ -1,7 +1,9 @@
-# Benvenuto nel Wiki di WikiFumetti
+# 🦸‍♂️ La mia collezione di fumetti
 
-Qui trovi la documentazione e le guide per usare **WikiFumetti**.
+Benvenuto nel mio archivio digitale di fumetti.  
+Qui troverai le mie collezioni organizzate per **casa editrice** e **personaggi**.
 
-## Indice
-- [Introduzione](Introduzione)
-- [Installazione](Installazione)
+## Indice principale
+- [Marvel](Marvel)
+- [DC Comics](DC-Comics)
+- [Sergio Bonelli Editore](Bonelli)
